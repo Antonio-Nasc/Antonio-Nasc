@@ -27,5 +27,5 @@ I'm a **Fullstack Software Developer** with a strong focus on **Mobile Developme
 ### 🔗 Connect with me:
 - 💼 **LinkedIn:** [jose-antonio-nascimento](https://www.linkedin.com/in/jose-antonio-nascimento-957124211/)
 - 🌐 **Portfolio:** [professional-portfolio-kappa-wine.vercel.app](https://professional-portfolio-kappa-wine.vercel.app/)
-- 🚀 **Featured Project:** [Health Tracker](https://health-tracker-git-master-jose-nascimentos-projects.vercel.app/)
+- 🚀 **Featured Project:** [Pulse FX](https://github.com/Antonio-Nasc/pulse-fx) — full stack exchange-rate dashboard (React, Fastify, PostgreSQL, Docker)
 - 📧 **Email:** [joseeantonioo2000@gmail.com](mailto:joseeantonioo2000@gmail.com)
